@@ -1,13 +1,13 @@
 # E-Commerce Sales Analytics and Customer Intelligence System
 
 ## Project Overview
-This project analyses e-commerce customer and sales data to understand revenue performance, product category contributions and monthly sales trends.
+This project analyses e-commerce sales and customer behaviour data to understand business performance, revenue trends and product category contributions.
 
 ## Objectives
 - Analyse overall sales performance.
 - Identify monthly revenue trends.
 - Compare revenue across product categories.
-- Explore customer and purchasing-related information.
+- Explore customer purchasing patterns.
 
 ## Technologies Used
 - Python
@@ -18,26 +18,33 @@ This project analyses e-commerce customer and sales data to understand revenue p
 - Google Colab
 
 ## Dataset
-The dataset contains 5,000 records and 18 columns, including order details, customer information, product categories, payment methods and sales amounts.
+- 5,000 records
+- 18 columns
+- Order details, customer information,
+  product categories, payment methods
+  and sales information.
 
-## Project Work
-- Data inspection and preprocessing.
-- Missing-value and duplicate checks.
-- Business performance KPI calculations.
-- Monthly revenue trend visualisation.
-- Product category revenue analysis.
+## Implementation
+1. Data inspection
+2. Data cleaning and preprocessing
+3. Business KPI calculations
+4. Monthly revenue analysis
+5. Product category analysis
 
 ## Key Findings
-- Total revenue: 4,915,544.57
-- Total orders: 5,000
-- Average order value: 983.11
-- Electronics generated the highest revenue among product categories.
-- Books generated the lowest revenue among product categories.
+- Total Revenue: 4,915,544.57
+- Total Orders: 5,000
+- Average Order Value: 983.11
+- Electronics generated the highest category revenue.
+- Books generated the lowest category revenue.
+
+## Repository Structure
+- data/ - Dataset and dataset information
+- ecommerce_sales_analysis.ipynb - Python analysis notebook
 
 ## How to Run
-1. Open the notebook in Google Colab.
-2. Upload the required CSV dataset.
-3. Run the cells sequentially to reproduce the analysis.
+Open the notebook in Google Colab.
+Upload the CSV dataset and run the cells sequentially.
 
 ## Author
 Ashritha Ambati
